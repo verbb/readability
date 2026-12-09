@@ -44,5 +44,8 @@
         "handle": "readability",
         "changelogUrl": "https://raw.githubusercontent.com/verbb/readability/craft-5/CHANGELOG.md",
         "class": "verbb\\readability\\Readability"
+    },
+    "config": {
+        "sort-packages": true
     }
 }
