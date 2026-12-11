@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Deprecated
+- Deprecated Readability in favour of [Forest](https://verbb.io/craft-plugins/forest), which is also free. Readability will remain available for Craft 5, but it won't be released for Craft 6. See [Other Plugins](https://verbb.io/craft-plugins/forest/docs/v1/get-started/other-plugins#readability) to compare the Readability and Forest syntax.
+
 ## 3.0.5 - 2026-10-05
 
 ### Fixed
