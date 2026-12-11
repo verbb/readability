@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Readability is deprecated and is being replaced by [Forest](https://verbb.io/craft-plugins/forest), which is also free. Readability will remain available for Craft 5, but it won't be released for Craft 6. The [Other Plugins](https://verbb.io/craft-plugins/forest/docs/v1/get-started/other-plugins#readability) page in the Forest docs compares the Readability and Forest syntax.
+> Readability is deprecated and is being replaced by [Forest](https://verbb.io/craft-plugins/forest), which is also free. Readability won't receive any further updates. The [Other Plugins](https://verbb.io/craft-plugins/forest/docs/v1/get-started/other-plugins#readability) page in the Forest docs compares the Readability and Forest syntax.
 
 <p align="center"><img src="https://assets.verbb.io/plugins/readability/readability-icon.svg" width="100" height="100" alt="Readability icon"></p>
 <h1 align="center">Readability for Craft CMS</h1>
